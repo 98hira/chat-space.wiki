@@ -1,1 +1,1 @@
-- Railsの7つのアクション
+- [Railsの7つのアクション](https://github.com/98hira/chat-space/wiki/Rails%E5%AE%9F%E8%A3%85%E3%83%A1%E3%83%A2)
